@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mina böcker</title>
+</head>
+<body>
+
+  <h1>Mina böcker</h1>
+
+  <form id="bookForm">
+    <input type="text" id="title" placeholder="Boktitel" required>
+    <input type="text" id="author" placeholder="Författare" required>
+    <label>
+    <input type="checkbox" id="favorite">
+    Favorit
+    </label>
+    <button type="submit">Lägg till bok</button>
+  </form>
+
+  <br>
+
+  <label>
+    <input type="checkbox" id="showFavorites">
+    Visa endast favoriter
+  </label>
+
+<select id="sort">
+  <option value="title-asc">Titel A–Ö</option>
+  <option value="title-desc">Titel Ö–A</option>
+  <option value="author-asc">Författare A–Ö</option>
+  <option value="author-desc">Författare Ö–A</option>
+  <option value="created-asc">Först till sist</option>
+  <option value="created-desc">Sist till först</option>
+</select>
+
+  
+  <div id="book-list"></div>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
